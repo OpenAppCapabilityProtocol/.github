@@ -22,7 +22,7 @@ Your app ships an `oacp.json` declaring what it can do. Any OACP-compatible assi
 
 ## Apps with OACP
 
-[Breezy Weather](https://github.com/OpenAppCapabilityProtocol/breezy-weather) | [Binary Eye](https://github.com/OpenAppCapabilityProtocol/BinaryEye) | [Voice Recorder](https://github.com/OpenAppCapabilityProtocol/Voice-Recorder) | [Libre Camera](https://github.com/OpenAppCapabilityProtocol/librecamera) | [Wikipedia](https://github.com/OpenAppCapabilityProtocol/apps-android-wikipedia) | [ArchiveTune](https://github.com/OpenAppCapabilityProtocol/ArchiveTune)
+[Breezy Weather](https://github.com/OpenAppCapabilityProtocol/breezy-weather) | [Binary Eye](https://github.com/OpenAppCapabilityProtocol/BinaryEye) | [Voice Recorder](https://github.com/OpenAppCapabilityProtocol/Voice-Recorder) | [Libre Camera](https://github.com/OpenAppCapabilityProtocol/librecamera) | [Wikipedia](https://github.com/OpenAppCapabilityProtocol/apps-android-wikipedia) | [ArchiveTune](https://github.com/OpenAppCapabilityProtocol/ArchiveTune) | [Live Darbar](https://github.com/0xharkirat/live_darbar)
 
 ## Add OACP to your app
 
